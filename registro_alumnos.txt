@@ -1,0 +1,15 @@
+100998 Pedro Valdéz pvaldez@fi.uba.ar 5
+89032 Carla Simone csimone@fi.uba.ar 7
+77542 Franco Lomba flomba@fi.uba.ar 10
+100223 Juana Pola jpola@fi.uba.ar 4
+122435 Lucia Fernandez lfernandez@fi.uba.ar 9
+201567 Mateo Ramirez mramirez@fi.uba.ar 8
+334567 Sofia Gonzalez sgonzalez@fi.uba.ar 6
+451278 Tomas Alvarez talvarez@fi.uba.ar 7
+567890 Martina Diaz mdiaz@fi.uba.ar 9
+678901 Lucas Cabrera lcabrera@fi.uba.ar 5
+789012 Valentina Morales vmorales@fi.uba.ar 10
+890123 Benjamin Ortiz bortiz@fi.uba.ar 4
+901234 Camila Rios crios@fi.uba.ar 8
+123456 Facundo Medina fmedina@fi.uba.ar 6
+234567 Julieta Castro jcastro@fi.uba.ar 7
