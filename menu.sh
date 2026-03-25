@@ -21,6 +21,7 @@ case $opcion in
     mkdir -p ~/EPNro1/procesado
     echo "Entorno creado"
     ;;
+
     2)
     # Asegurar que los directorios existen
     mkdir -p ~/EPNro1/
@@ -33,6 +34,7 @@ case $opcion in
 
     # Crear el script consolidar.sh
     cat > ~/EPNro1/consolidar.sh << 'EOF'
+
 #!/bin/bash
 
 for archivo in ~/EPNro1/entrada/*; do
